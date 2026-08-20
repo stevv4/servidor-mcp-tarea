@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "todo-server": {
+      "command": "C:\\RUTA\\A\\python.exe",
+      "args": [
+        "C:\\RUTA\\A\\mcp-todo-server\\server.py"
+      ]
+    }
+  }
+}

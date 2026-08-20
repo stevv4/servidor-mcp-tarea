@@ -1,0 +1,25 @@
+
+1. Agregar primera tarea
+[
+  "{\n  \"message\": \"Tarea agregada\",\n  \"task\": {\n    \"id\": 1,\n    \"name\": \"Estudiar MCP\",\n    \"description\": \"Leer el capítulo 2\",\n    \"priority\": \"alta\",\n    \"completed\": false\n  }\n}"
+]
+
+2. Agregar segunda tarea
+[
+  "{\n  \"message\": \"Tarea agregada\",\n  \"task\": {\n    \"id\": 2,\n    \"name\": \"Hacer diagrama\",\n    \"description\": \"Dibujar la arquitectura\",\n    \"priority\": \"media\",\n    \"completed\": false\n  }\n}"
+]
+
+3. Consultar Resource
+[
+  "[\n  {\n    \"id\": 1,\n    \"name\": \"Estudiar MCP\",\n    \"description\": \"Leer el capítulo 2\",\n    \"priority\": \"alta\",\n    \"completed\": false\n  },\n  {\n    \"id\": 2,\n    \"name\": \"Hacer diagrama\",\n    \"description\": \"Dibujar la arquitectura\",\n    \"priority\": \"media\",\n    \"completed\": false\n  }\n]"
+]
+
+4. Completar una tarea
+[
+  "{\n  \"message\": \"Tarea completada\",\n  \"task\": {\n    \"id\": 1,\n    \"name\": \"Estudiar MCP\",\n    \"description\": \"Leer el capítulo 2\",\n    \"priority\": \"alta\",\n    \"completed\": true\n  }\n}"
+]
+
+5. Generar Prompt
+[
+  "Genera un resumen diario corto con estos datos: 1 tarea(s) pendiente(s) y 1 completada(s). Tareas: [{\"id\": 1, \"name\": \"Estudiar MCP\", \"description\": \"Leer el capítulo 2\", \"priority\": \"alta\", \"completed\": true}, {\"id\": 2, \"name\": \"Hacer diagrama\", \"description\": \"Dibujar la arquitectura\", \"priority\": \"media\", \"completed\": false}]"
+]

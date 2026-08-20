@@ -40,6 +40,4 @@ El servidor ofrece:
 
 Copie `claude_desktop_config.example.json` y sustituya las dos rutas de ejemplo por las rutas absolutas de Python y `server.py`. Después, cierre y vuelva a abrir Claude Desktop.
 
-## Evidencia sugerida
 
-Tome una captura de cada operación en Claude Desktop o MCP Inspector: consultar el recurso, agregar dos tareas, completar una y abrir el prompt. El archivo `evidencia_demo.txt` contiene una prueba automática equivalente.
